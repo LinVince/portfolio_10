@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VArk — Cybersecurity Solutions</title>
+  <meta name="description" content="VArk by Vince — modern, reliable cybersecurity solutions.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand">
+        <div class="logo">VArk</div>
+        <div class="tag">By Vince — Trusted Cybersecurity</div>
+      </div>
+      <nav class="nav">
+        <a href="#value">Why VArk</a>
+        <a href="#products">Products</a>
+        <a href="#advantages">Advantages</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Security engineered for the modern threat landscape</h1>
+          <p class="lead">VArk provides hardened, enterprise-grade cybersecurity solutions that are cold, precise and uncompromising — so you can run your business confidently.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">See Products</a>
+            <a href="#contact" class="btn btn-outline">Get a Demo</a>
+          </div>
+          <ul class="trust-list">
+            <li><strong>99.99%</strong> uptime-ready architecture</li>
+            <li><strong>Zero-trust</strong> defaults</li>
+            <li><strong>Quick</strong> deployment (cloud or on-prem)</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="device-card">
+            <div class="shield">
+              <svg viewBox="0 0 64 64" width="80" height="80" aria-hidden="true"><path d="M32 4 L58 14 V30 C58 46 46 60 32 60 C18 60 6 46 6 30 V14 Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="stats">
+              <div><span>24/7</span> Monitoring</div>
+              <div><span>AI</span> Threat Detection</div>
+              <div><span>Compliance</span> Ready</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="value" class="value-prop">
+      <div class="container">
+        <h2>Value Proposition</h2>
+        <p>VArk unites deep observability, automated response and minimal friction deployment so organizations can neutralize threats faster and with fewer false positives. We focus on tactical visibility + strategic resilience.</p>
+        <div class="metrics-grid">
+          <div class="metric"><div class="num"><span>80%</span> reduction</div><div class="meta">Mean time to detect</div></div>
+          <div class="metric"><div class="num"><span>60%</span> fewer</div><div class="meta">False positives</div></div>
+          <div class="metric"><div class="num"><span>95%</span> coverage</div><div class="meta">Threat intel sync</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products">
+      <div class="container">
+        <h2>Product Showcase</h2>
+        <p class="intro">Modular solutions that integrate or run standalone — pick what fits your risk profile.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>VArk Sentinel</h3>
+            <p>Enterprise SIEM with advanced correlation, tailored retention policies and high-fidelity alerts.</p>
+            <ul>
+              <li>Real-time analytics</li>
+              <li>Customisable retention</li>
+              <li>Rapid forensics</li>
+            </ul>
+            <div class="card-foot"><a class="btn btn-sm" href="#contact">Request Trial</a></div>
+          </article>
+
+          <article class="card">
+            <h3>VArk Vault</h3>
+            <p>Secure vault for secrets management and credential rotation with auditable workflows.</p>
+            <ul>
+              <li>Secrets lifecycle</li>
+              <li>Access policies & RBAC</li>
+              <li>Encrypted at rest</li>
+            </ul>
+            <div class="card-foot"><a class="btn btn-sm" href="#contact">Learn More</a></div>
+          </article>
+
+          <article class="card">
+            <h3>VArk Shield</h3>
+            <p>Endpoint protection + EDR with lightweight agents and centralized orchestration.</p>
+            <ul>
+              <li>Behavioral detection</li>
+              <li>Automated isolation</li>
+              <li>Cross-platform</li>
+            </ul>
+            <div class="card-foot"><a class="btn btn-sm" href="#contact">Start Free</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages">
+      <div class="container">
+        <h2>Advantages</h2>
+        <div class="adv-grid">
+          <div class="adv"><h4>Cold, Deterministic Security</h4><p>Rules and ML models tuned to reduce noise — decisions you can audit.</p></div>
+          <div class="adv"><h4>Modern Architecture</h4><p>Microservices-friendly, cloud-native, and compliant with major standards.</p></div>
+          <div class="adv"><h4>Reliable Support</h4><p>24/7 incident response retainer options and transparent SLAs.</p></div>
+          <div class="adv"><h4>Privacy-first</h4><p>Minimal data collection and strong encryption by default.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <h2>Customer Reviews</h2>
+        <div class="reviews-wrap">
+          <button class="rev-btn prev" aria-label="Previous review">◀</button>
+          <div class="review-card" id="reviewCard">
+            <!-- JS will inject reviews here -->
+          </div>
+          <button class="rev-btn next" aria-label="Next review">▶</button>
+        </div>
+        <div class="review-dots" id="reviewDots" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact — Get a demo</h2>
+        <p>Ready to harden your defenses? Tell us about your environment and we'll propose the right configuration.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); handleContact()">
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Work email" required>
+          <select id="interest">
+            <option>VArk Sentinel</option>
+            <option>VArk Vault</option>
+            <option>VArk Shield</option>
+            <option>All Solutions</option>
+          </select>
+          <textarea id="message" placeholder="Short message (optional)"></textarea>
+          <div class="form-row">
+            <button class="btn btn-primary" type="submit">Request Demo</button>
+            <button class="btn btn-outline" type="button" onclick="copyEmail()">Copy Contact Email</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="year"></span> VArk — Designed by Vince</div>
+      <div class="social">Security • Trust • Resilience</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
